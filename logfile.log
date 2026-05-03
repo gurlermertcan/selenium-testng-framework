@@ -1,0 +1,1027 @@
+2025-12-13 02:35:57,239 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:35:59,892 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:36:05,662 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:36:16,190 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:36:21,252 INFO  [Log] Test bitti.
+2025-12-13 02:36:21,268 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_01() PASSED
+2025-12-13 02:36:21,454 INFO  [Log] Test Suite bitti.
+2025-12-13 02:38:29,536 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:38:31,578 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:38:37,697 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:38:48,228 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:38:53,332 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:38:53,354 INFO  [Log] Test bitti.
+2025-12-13 02:38:53,358 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_02() PASSED
+2025-12-13 02:38:53,507 INFO  [Log] Test Suite bitti.
+2025-12-13 02:39:39,911 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:39:41,662 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:39:48,688 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:39:59,621 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:40:04,677 INFO  [Log] Test bitti.
+2025-12-13 02:40:04,682 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_01() PASSED
+2025-12-13 02:40:04,685 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:40:06,532 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:40:17,082 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:40:22,192 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:40:22,213 INFO  [Log] Test bitti.
+2025-12-13 02:40:22,214 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_02() PASSED
+2025-12-13 02:40:22,215 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:40:23,651 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:40:34,294 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:40:41,187 INFO  [Log] Test bitti.
+2025-12-13 02:40:41,188 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_03() PASSED
+2025-12-13 02:40:41,189 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:40:42,164 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:40:52,698 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:40:59,966 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_04()_20251213_024059.png
+2025-12-13 02:40:59,967 INFO  [Log] Test bitti.
+2025-12-13 02:40:59,967 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_04() FAILED with cause : Para birimi → PopUp: TL, Product: $ ==> expected: <TL> but was: <$>
+2025-12-13 02:40:59,974 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:41:01,003 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:41:11,674 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:41:18,821 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_05()_20251213_024118.png
+2025-12-13 02:41:18,821 INFO  [Log] Test bitti.
+2025-12-13 02:41:18,822 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_05() FAILED with cause : Tutar uyuşmazlığı => PopUp: 23.9, Product: 19.12 ==> expected: <23.9> but was: <19.12>
+2025-12-13 02:41:21,672 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:41:23,782 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:41:33,640 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:41:41,169 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:41:43,376 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:41:45,693 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_01()_20251213_024145.png
+2025-12-13 02:41:45,694 INFO  [Log] Test bitti.
+2025-12-13 02:41:45,698 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_01() FAILED with cause : Index 0 out of bounds for length 0
+2025-12-13 02:41:45,785 INFO  [Log] Test Suite bitti.
+2025-12-13 02:41:49,341 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:41:54,477 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:41:54,506 INFO  [Log] Test bitti.
+2025-12-13 02:41:54,509 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_02() PASSED
+2025-12-13 02:41:54,619 INFO  [Log] Test Suite bitti.
+2025-12-13 02:45:21,618 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:45:23,300 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:45:28,056 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:45:39,038 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:45:44,557 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:45:44,583 INFO  [Log] Test bitti.
+2025-12-13 02:45:44,587 INFO  [Log] 1 - (390, 844) PASSED
+2025-12-13 02:45:44,591 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:45:46,658 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:45:57,350 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:46:02,508 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:46:02,533 INFO  [Log] Test bitti.
+2025-12-13 02:46:02,533 INFO  [Log] 2 - (768, 1024) PASSED
+2025-12-13 02:46:02,535 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:46:03,885 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:46:14,733 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:46:19,891 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:46:19,911 INFO  [Log] Test bitti.
+2025-12-13 02:46:19,911 INFO  [Log] 3 - (1366, 768) PASSED
+2025-12-13 02:46:19,913 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:46:21,285 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:46:31,986 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:46:37,129 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:46:37,146 INFO  [Log] Test bitti.
+2025-12-13 02:46:37,147 INFO  [Log] 4 - (1920, 1080) PASSED
+2025-12-13 02:46:37,250 INFO  [Log] Test Suite bitti.
+2025-12-13 02:46:57,896 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 02:46:59,709 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:47:05,800 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:47:17,052 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:47:22,581 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:47:22,696 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_1 - (390, 844)_20251213_024722.png
+2025-12-13 02:47:22,697 INFO  [Log] Test bitti.
+2025-12-13 02:47:22,701 ERROR [Log] 1 - (390, 844) FAILED with cause : Homepage sayfasında popup x tuşuna tıklanmasına rağmen kapanmadı. ==> expected: <false> but was: <true>
+2025-12-13 02:47:22,708 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:47:23,930 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:47:34,705 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:47:39,851 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:47:39,981 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_2 - (768, 1024)_20251213_024739.png
+2025-12-13 02:47:39,982 INFO  [Log] Test bitti.
+2025-12-13 02:47:39,982 ERROR [Log] 2 - (768, 1024) FAILED with cause : Homepage sayfasında popup x tuşuna tıklanmasına rağmen kapanmadı. ==> expected: <false> but was: <true>
+2025-12-13 02:47:39,986 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:47:41,236 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:47:51,843 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:47:57,027 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:47:57,162 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_3 - (1366, 768)_20251213_024757.png
+2025-12-13 02:47:57,163 INFO  [Log] Test bitti.
+2025-12-13 02:47:57,163 ERROR [Log] 3 - (1366, 768) FAILED with cause : Homepage sayfasında popup x tuşuna tıklanmasına rağmen kapanmadı. ==> expected: <false> but was: <true>
+2025-12-13 02:47:57,166 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 02:47:58,331 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 02:48:09,056 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 02:48:14,214 INFO  [Log] PopUp button tıklandı.
+2025-12-13 02:48:14,410 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_4 - (1920, 1080)_20251213_024814.png
+2025-12-13 02:48:14,410 INFO  [Log] Test bitti.
+2025-12-13 02:48:14,411 ERROR [Log] 4 - (1920, 1080) FAILED with cause : Homepage sayfasında popup x tuşuna tıklanmasına rağmen kapanmadı. ==> expected: <false> but was: <true>
+2025-12-13 02:48:14,526 INFO  [Log] Test Suite bitti.
+2025-12-13 03:01:01,344 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:01:03,223 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:01:12,510 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:01:23,348 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:01:30,307 INFO  [Log] Test bitti.
+2025-12-13 03:01:30,313 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_03() PASSED
+2025-12-13 03:01:30,416 INFO  [Log] Test Suite bitti.
+2025-12-13 03:10:56,612 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:10:58,088 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:11:02,666 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:11:13,955 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:11:21,067 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_04()_20251213_031120.png
+2025-12-13 03:11:21,069 INFO  [Log] Test bitti.
+2025-12-13 03:11:21,075 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_04() FAILED with cause : Para birimi → PopUp: TL, Product: $ ==> expected: <TL> but was: <$>
+2025-12-13 03:11:21,181 INFO  [Log] Test Suite bitti.
+2025-12-13 03:24:15,402 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:24:16,854 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:24:19,903 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:24:31,771 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:24:42,502 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_05()_20251213_032442.png
+2025-12-13 03:24:42,503 INFO  [Log] Test bitti.
+2025-12-13 03:24:42,508 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_05() FAILED with cause : no such element: Unable to locate element: {"method":"xpath","selector":"(//div[@class='ins-infobox']//div[@class='ins-title'])[2]"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-VJ727E6', ip: '192.168.1.67', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [47621532b2696901666e742c36027ee1, findElement {using=xpath, value=(//div[@class='ins-infobox']//div[@class='ins-title'])[2]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\90553\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55598}, goog:processID: 9044, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:55598/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 47621532b2696901666e742c36027ee1
+2025-12-13 03:24:42,610 INFO  [Log] Test Suite bitti.
+2025-12-13 03:28:14,758 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:28:16,200 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:28:19,111 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:28:29,736 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:28:36,828 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_05()_20251213_032836.png
+2025-12-13 03:28:36,829 INFO  [Log] Test bitti.
+2025-12-13 03:28:36,834 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_05() FAILED with cause : Tutar uyuşmazlığı => PopUp: 23.9, Product: 19.12 ==> expected: <23.9> but was: <19.12>
+2025-12-13 03:28:36,945 INFO  [Log] Test Suite bitti.
+2025-12-13 03:30:24,618 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:30:26,133 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:30:30,499 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:30:41,557 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:30:48,502 INFO  [Log] Test bitti.
+2025-12-13 03:30:48,505 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_True_06() PASSED
+2025-12-13 03:30:48,613 INFO  [Log] Test Suite bitti.
+2025-12-13 03:31:26,784 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:31:28,260 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:31:35,574 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_07()_20251213_033135.png
+2025-12-13 03:31:35,577 INFO  [Log] Test bitti.
+2025-12-13 03:31:35,583 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_07() FAILED with cause : element click intercepted: Element <a href="https://piratesquad.rocks/men/1-hummingbird-printed-t-shirt.html">...</a> is not clickable at point (535, 855). Other element would receive the click: <div class="inspector-title">...</div>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-VJ727E6', ip: '192.168.1.67', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [b50fb6e63aba9bf9d6e1e74cb07b1347, clickElement {id=f.C13EA0628773DFA497DAEC92CBDFFF5D.d.AF89CF962329F53F04FBAD6B114BDE6E.e.31}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\90553\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55718}, goog:processID: 3108, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:55718/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on WINDOWS (b50fb6e63aba9bf9d6e1e74cb07b1347)] -> css selector: div[class='products'] h3[class='h3 product-title'] > a]
+Session ID: b50fb6e63aba9bf9d6e1e74cb07b1347
+2025-12-13 03:31:35,699 INFO  [Log] Test Suite bitti.
+2025-12-13 03:35:42,119 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:35:43,606 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:35:48,379 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:35:59,229 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:36:00,141 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:36:00,217 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 03:36:01,373 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 03:36:02,251 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:36:09,648 INFO  [Log] Cart button tıklandı.
+2025-12-13 03:36:09,775 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_True_07()_20251213_033609.png
+2025-12-13 03:36:09,777 INFO  [Log] Test bitti.
+2025-12-13 03:36:09,783 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_07() FAILED with cause : Ürün sayıları eşit değil => PopUp: CART COUNT (2), Product: CART COUNT (1) ==> expected: <CART COUNT (2)> but was: <CART COUNT (1)>
+2025-12-13 03:36:09,889 INFO  [Log] Test Suite bitti.
+2025-12-13 03:39:23,709 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 03:39:25,589 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:39:41,614 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:39:53,412 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:40:00,170 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 03:40:10,735 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_1 - (390, 844)_20251213_034010.png
+2025-12-13 03:40:10,737 INFO  [Log] Test bitti.
+2025-12-13 03:40:10,741 ERROR [Log] 1 - (390, 844) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 03:40:10,754 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:40:12,804 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:40:23,395 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:40:30,321 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 03:40:40,919 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_2 - (768, 1024)_20251213_034040.png
+2025-12-13 03:40:40,920 INFO  [Log] Test bitti.
+2025-12-13 03:40:40,920 ERROR [Log] 2 - (768, 1024) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 03:40:40,925 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:40:42,823 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:40:53,380 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:41:00,269 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 03:41:10,821 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_3 - (1366, 768)_20251213_034110.png
+2025-12-13 03:41:10,821 INFO  [Log] Test bitti.
+2025-12-13 03:41:10,822 ERROR [Log] 3 - (1366, 768) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 03:41:10,824 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 03:41:12,411 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 03:41:23,045 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 03:41:29,968 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 03:41:40,550 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_4 - (1920, 1080)_20251213_034140.png
+2025-12-13 03:41:40,551 INFO  [Log] Test bitti.
+2025-12-13 03:41:40,551 ERROR [Log] 4 - (1920, 1080) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 03:41:40,661 INFO  [Log] Test Suite bitti.
+2025-12-13 04:04:21,005 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:04:22,490 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:04:33,638 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:04:44,728 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:04:50,390 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_1 - (390, 844)_20251213_040450.png
+2025-12-13 04:04:50,392 INFO  [Log] Test bitti.
+2025-12-13 04:04:50,396 ERROR [Log] 1 - (390, 844) FAILED with cause : Ölçekte popup responsive değil. ==> expected: <true> but was: <false>
+2025-12-13 04:04:50,404 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:04:53,627 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:05:04,522 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:05:09,746 INFO  [Log] Test bitti.
+2025-12-13 04:05:09,747 INFO  [Log] 2 - (768, 1024) PASSED
+2025-12-13 04:05:09,748 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:05:11,327 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:05:21,803 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:05:27,031 INFO  [Log] Test bitti.
+2025-12-13 04:05:27,031 INFO  [Log] 3 - (1366, 768) PASSED
+2025-12-13 04:05:27,032 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:05:28,411 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:05:38,836 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:05:44,080 INFO  [Log] Test bitti.
+2025-12-13 04:05:44,081 INFO  [Log] 4 - (1920, 1080) PASSED
+2025-12-13 04:05:44,197 INFO  [Log] Test Suite bitti.
+2025-12-13 04:07:31,573 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:07:33,052 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:07:44,003 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:07:54,638 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:08:00,184 INFO  [Log] Test bitti.
+2025-12-13 04:08:00,187 INFO  [Log] 1 - (390, 844) PASSED
+2025-12-13 04:08:00,190 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:08:03,066 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:08:14,837 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:08:20,015 INFO  [Log] Test bitti.
+2025-12-13 04:08:20,016 INFO  [Log] 2 - (768, 1024) PASSED
+2025-12-13 04:08:20,017 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:08:20,986 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:08:32,403 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:08:37,591 INFO  [Log] Test bitti.
+2025-12-13 04:08:37,591 INFO  [Log] 3 - (1366, 768) PASSED
+2025-12-13 04:08:37,593 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:08:40,024 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:08:50,582 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:08:55,757 INFO  [Log] Test bitti.
+2025-12-13 04:08:55,758 INFO  [Log] 4 - (1920, 1080) PASSED
+2025-12-13 04:08:55,865 INFO  [Log] Test Suite bitti.
+2025-12-13 04:09:50,785 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:09:52,288 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:10:03,161 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:10:13,751 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:10:19,391 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_1 - (390, 844)_20251213_041019.png
+2025-12-13 04:10:19,395 INFO  [Log] Test bitti.
+2025-12-13 04:10:19,398 ERROR [Log] 1 - (390, 844) FAILED with cause : Ölçekte popup responsive değil. ==> expected: <true> but was: <false>
+2025-12-13 04:10:19,413 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:10:20,581 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:10:31,109 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:10:36,320 INFO  [Log] Test bitti.
+2025-12-13 04:10:36,320 INFO  [Log] 2 - (768, 1024) PASSED
+2025-12-13 04:10:36,321 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:10:37,404 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:10:49,695 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:10:54,919 INFO  [Log] Test bitti.
+2025-12-13 04:10:54,919 INFO  [Log] 3 - (1366, 768) PASSED
+2025-12-13 04:10:54,921 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:10:56,968 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:11:07,593 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:11:12,821 INFO  [Log] Test bitti.
+2025-12-13 04:11:12,821 INFO  [Log] 4 - (1920, 1080) PASSED
+2025-12-13 04:11:12,927 INFO  [Log] Test Suite bitti.
+2025-12-13 04:18:03,429 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:18:04,950 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:18:11,437 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:18:22,700 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:18:29,446 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 04:18:39,989 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_1 - (390, 844)_20251213_041839.png
+2025-12-13 04:18:39,990 INFO  [Log] Test bitti.
+2025-12-13 04:18:39,994 ERROR [Log] 1 - (390, 844) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 04:18:40,005 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:18:41,110 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:18:51,654 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:18:58,556 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 04:19:09,091 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_2 - (768, 1024)_20251213_041909.png
+2025-12-13 04:19:09,092 INFO  [Log] Test bitti.
+2025-12-13 04:19:09,092 ERROR [Log] 2 - (768, 1024) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 04:19:09,096 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:19:10,766 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:19:21,281 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:19:28,156 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 04:19:38,703 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_3 - (1366, 768)_20251213_041938.png
+2025-12-13 04:19:38,703 INFO  [Log] Test bitti.
+2025-12-13 04:19:38,704 ERROR [Log] 3 - (1366, 768) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 04:19:38,706 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:19:39,716 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:19:50,269 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:19:56,674 INFO  [Log] PopUp Add To Card button tıklandı.
+2025-12-13 04:20:07,248 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_4 - (1920, 1080)_20251213_042007.png
+2025-12-13 04:20:07,249 INFO  [Log] Test bitti.
+2025-12-13 04:20:07,249 ERROR [Log] 4 - (1920, 1080) FAILED with cause : Cart butonu tıklanabilir olmadığından içerde ürün olmadığı anlaşıldı. ==> expected: <true> but was: <false>
+2025-12-13 04:20:07,355 INFO  [Log] Test Suite bitti.
+2025-12-13 04:23:34,359 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:23:35,850 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:23:43,239 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:23:54,566 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:24:00,086 INFO  [Log] PopUp button tıklandı.
+2025-12-13 04:24:00,204 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_1 - (390, 844)_20251213_042400.png
+2025-12-13 04:24:00,209 INFO  [Log] Test bitti.
+2025-12-13 04:24:00,218 ERROR [Log] 1 - (390, 844) FAILED with cause : Mobil ölçekte popup kapanmıyor. ==> expected: <false> but was: <true>
+2025-12-13 04:24:00,230 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:24:02,483 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:24:12,984 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:24:18,143 INFO  [Log] PopUp button tıklandı.
+2025-12-13 04:24:18,248 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_2 - (768, 1024)_20251213_042418.png
+2025-12-13 04:24:18,249 INFO  [Log] Test bitti.
+2025-12-13 04:24:18,249 ERROR [Log] 2 - (768, 1024) FAILED with cause : Mobil ölçekte popup kapanmıyor. ==> expected: <false> but was: <true>
+2025-12-13 04:24:18,253 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:24:19,315 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:24:29,863 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:24:35,013 INFO  [Log] PopUp button tıklandı.
+2025-12-13 04:24:35,130 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_3 - (1366, 768)_20251213_042435.png
+2025-12-13 04:24:35,131 INFO  [Log] Test bitti.
+2025-12-13 04:24:35,131 ERROR [Log] 3 - (1366, 768) FAILED with cause : Mobil ölçekte popup kapanmıyor. ==> expected: <false> but was: <true>
+2025-12-13 04:24:35,133 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:24:36,492 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:24:47,023 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:24:52,202 INFO  [Log] PopUp button tıklandı.
+2025-12-13 04:24:52,376 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_4 - (1920, 1080)_20251213_042452.png
+2025-12-13 04:24:52,376 INFO  [Log] Test bitti.
+2025-12-13 04:24:52,376 ERROR [Log] 4 - (1920, 1080) FAILED with cause : Mobil ölçekte popup kapanmıyor. ==> expected: <false> but was: <true>
+2025-12-13 04:24:52,486 INFO  [Log] Test Suite bitti.
+2025-12-13 04:33:37,737 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:33:39,159 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:34:00,859 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_HomepagePage_OnsiteExperiment_False_01()_20251213_043400.png
+2025-12-13 04:34:00,861 INFO  [Log] Test bitti.
+2025-12-13 04:34:00,864 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_False_01() FAILED with cause : Homepage sayfasında işlem yapılmadan popup aktif oldu. ==> expected: <true> but was: <false>
+2025-12-13 04:34:00,973 INFO  [Log] Test Suite bitti.
+2025-12-13 04:37:24,880 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:37:26,376 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:37:47,740 INFO  [Log] Test bitti.
+2025-12-13 04:37:47,744 INFO  [Log] MyStore_HomepagePage_OnsiteExperiment_False_01() PASSED
+2025-12-13 04:37:47,847 INFO  [Log] Test Suite bitti.
+2025-12-13 04:38:24,533 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:38:25,983 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:38:31,180 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:38:42,063 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:38:43,982 INFO  [Log] Accessories Home Accessories button tıklandı.
+2025-12-13 04:38:49,170 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_AccessoriesHomeAccessoriesPage_OnsiteExperiment_False_01()_20251213_043849.png
+2025-12-13 04:38:49,173 INFO  [Log] Test bitti.
+2025-12-13 04:38:49,184 ERROR [Log] MyStore_AccessoriesHomeAccessoriesPage_OnsiteExperiment_False_01() FAILED with cause : Accessories Home Accessories sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 04:38:49,300 INFO  [Log] Test Suite bitti.
+2025-12-13 04:47:03,359 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:47:05,228 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:47:07,929 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:47:18,484 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:47:20,006 INFO  [Log] Accessories Stationery button tıklandı.
+2025-12-13 04:47:25,182 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_AccessoriesStationeryPage_OnsiteExperiment_False_01()_20251213_044725.png
+2025-12-13 04:47:25,183 INFO  [Log] Test bitti.
+2025-12-13 04:47:25,186 ERROR [Log] MyStore_AccessoriesStationeryPage_OnsiteExperiment_False_01() FAILED with cause : Accessories Stationery sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 04:47:25,290 INFO  [Log] Test Suite bitti.
+2025-12-13 04:50:41,327 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:50:42,823 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:50:45,819 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:50:56,491 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:50:57,295 INFO  [Log] All Products button tıklandı.
+2025-12-13 04:51:02,472 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_AllProductsPage_OnsiteExperiment_False_01()_20251213_045102.png
+2025-12-13 04:51:02,474 INFO  [Log] Test bitti.
+2025-12-13 04:51:02,478 ERROR [Log] MyStore_AllProductsPage_OnsiteExperiment_False_01() FAILED with cause : All Products sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 04:51:02,578 INFO  [Log] Test Suite bitti.
+2025-12-13 04:53:39,687 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:53:41,139 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:53:44,784 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:53:44,872 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:53:46,042 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:53:46,873 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:53:47,315 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:53:57,864 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:53:58,341 INFO  [Log] Cart button tıklandı.
+2025-12-13 04:54:13,838 INFO  [Log] Test bitti.
+2025-12-13 04:54:13,843 INFO  [Log] MyStore_CartPage_OnsiteExperiment_False_01() PASSED
+2025-12-13 04:54:13,942 INFO  [Log] Test Suite bitti.
+2025-12-13 04:55:20,247 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:55:21,724 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:55:24,954 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:55:25,040 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:55:26,209 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:55:26,893 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:55:27,232 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:55:37,710 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:55:38,326 INFO  [Log] Cart button tıklandı.
+2025-12-13 04:55:53,837 INFO  [Log] Test bitti.
+2025-12-13 04:55:53,841 INFO  [Log] MyStore_CartPage_OnsiteExperiment_False_01() PASSED
+2025-12-13 04:55:53,946 INFO  [Log] Test Suite bitti.
+2025-12-13 04:56:38,009 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:56:39,451 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:56:44,134 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:56:44,217 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:56:45,367 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:56:46,007 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:56:46,396 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:56:56,901 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:56:57,280 INFO  [Log] Cart button tıklandı.
+2025-12-13 04:57:12,774 INFO  [Log] Test bitti.
+2025-12-13 04:57:12,777 INFO  [Log] MyStore_CartPage_OnsiteExperiment_False_01() PASSED
+2025-12-13 04:57:12,884 INFO  [Log] Test Suite bitti.
+2025-12-13 04:58:01,015 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:58:02,502 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:58:05,288 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:58:05,372 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:58:06,535 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 04:58:07,166 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:58:07,466 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:58:07,789 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:58:18,285 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:58:18,702 INFO  [Log] Cart button tıklandı.
+2025-12-13 04:58:34,200 INFO  [Log] Test bitti.
+2025-12-13 04:58:34,203 INFO  [Log] MyStore_CartPage_OnsiteExperiment_False_01() PASSED
+2025-12-13 04:58:34,314 INFO  [Log] Test Suite bitti.
+2025-12-13 04:59:30,488 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 04:59:31,965 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 04:59:35,257 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:59:35,817 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 04:59:46,793 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 04:59:57,476 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_CartPage_OnsiteExperiment_False_01()_20251213_045957.png
+2025-12-13 04:59:57,478 INFO  [Log] Test bitti.
+2025-12-13 04:59:57,483 ERROR [Log] MyStore_CartPage_OnsiteExperiment_False_01() FAILED with cause : no such element: Unable to locate element: {"method":"css selector","selector":"div[class='blockcart cart-preview active']"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-VJ727E6', ip: '192.168.1.67', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [08d2d4b441ae2b50df4e049459fc2735, findElement {using=css selector, value=div[class='blockcart cart-preview active']}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\90553\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57728}, goog:processID: 19252, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57728/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 08d2d4b441ae2b50df4e049459fc2735
+2025-12-13 04:59:57,593 INFO  [Log] Test Suite bitti.
+2025-12-13 05:00:35,680 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:00:37,145 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:00:40,020 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:00:50,750 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:01:06,515 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_CartPage_OnsiteExperiment_False_01()_20251213_050106.png
+2025-12-13 05:01:06,517 INFO  [Log] Test bitti.
+2025-12-13 05:01:06,525 ERROR [Log] MyStore_CartPage_OnsiteExperiment_False_01() FAILED with cause : no such element: Unable to locate element: {"method":"css selector","selector":"div[class='blockcart cart-preview active']"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://selenium.dev/exceptions/#no_such_element
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-VJ727E6', ip: '192.168.1.67', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [66c664120dd0980ecfae30c130372bac, findElement {using=css selector, value=div[class='blockcart cart-preview active']}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\90553\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57769}, goog:processID: 29020, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57769/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 66c664120dd0980ecfae30c130372bac
+2025-12-13 05:01:06,629 INFO  [Log] Test Suite bitti.
+2025-12-13 05:01:16,681 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:01:18,141 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:01:22,203 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:01:22,297 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:01:33,616 INFO  [Log] Product 1 button tıklandı.
+2025-12-13 05:01:33,688 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:01:45,362 INFO  [Log] Product 2 button tıklandı.
+2025-12-13 05:01:45,425 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:01:57,020 INFO  [Log] Product 3 button tıklandı.
+2025-12-13 05:01:57,090 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:02:08,186 INFO  [Log] Product 4 button tıklandı.
+2025-12-13 05:02:08,253 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:02:19,402 INFO  [Log] Product 5 button tıklandı.
+2025-12-13 05:02:19,489 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:02:30,774 INFO  [Log] Product 6 button tıklandı.
+2025-12-13 05:02:30,839 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:02:42,576 INFO  [Log] Product 7 button tıklandı.
+2025-12-13 05:02:42,631 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:02:43,749 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:02:44,484 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:02:45,127 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:02:55,731 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:03:01,413 INFO  [Log] Cart button tıklandı.
+2025-12-13 05:03:06,583 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_CartPage_OnsiteExperiment_False_01()_20251213_050306.png
+2025-12-13 05:03:06,585 INFO  [Log] Test bitti.
+2025-12-13 05:03:06,591 ERROR [Log] MyStore_CartPage_OnsiteExperiment_False_01() FAILED with cause : Cart sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:03:06,700 INFO  [Log] Test Suite bitti.
+2025-12-13 05:03:38,308 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:03:39,778 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:03:43,261 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:03:43,347 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:03:44,523 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:03:45,264 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:03:45,824 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:03:56,914 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:04:02,555 INFO  [Log] Cart button tıklandı.
+2025-12-13 05:04:18,059 INFO  [Log] Test bitti.
+2025-12-13 05:04:18,064 INFO  [Log] MyStore_CartPage_OnsiteExperiment_False_01() PASSED
+2025-12-13 05:04:18,191 INFO  [Log] Test Suite bitti.
+2025-12-13 05:04:45,718 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:04:47,178 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:04:50,465 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:04:50,558 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:04:54,402 INFO  [Log] Add To Cart button tıklandı.
+2025-12-13 05:04:55,128 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:04:55,520 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:05:07,274 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:05:12,819 INFO  [Log] Cart button tıklandı.
+2025-12-13 05:05:17,950 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_CartPage_OnsiteExperiment_False_01()_20251213_050517.png
+2025-12-13 05:05:17,952 INFO  [Log] Test bitti.
+2025-12-13 05:05:17,955 ERROR [Log] MyStore_CartPage_OnsiteExperiment_False_01() FAILED with cause : Cart sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:05:18,079 INFO  [Log] Test Suite bitti.
+2025-12-13 05:07:50,134 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:07:51,607 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:07:55,296 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:08:05,928 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:08:12,703 INFO  [Log] Art button tıklandı.
+2025-12-13 05:08:17,850 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ArtPage_OnsiteExperiment_False_01()_20251213_050817.png
+2025-12-13 05:08:17,852 INFO  [Log] Test bitti.
+2025-12-13 05:08:17,857 ERROR [Log] MyStore_ArtPage_OnsiteExperiment_False_01() FAILED with cause : Art sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:08:17,958 INFO  [Log] Test Suite bitti.
+2025-12-13 05:11:00,257 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:11:01,733 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:11:05,331 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:11:16,024 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:11:21,792 INFO  [Log] Clothes Men button tıklandı.
+2025-12-13 05:11:26,939 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ClothesMenPage_OnsiteExperiment_False_01()_20251213_051126.png
+2025-12-13 05:11:26,941 INFO  [Log] Test bitti.
+2025-12-13 05:11:26,944 ERROR [Log] MyStore_ClothesMenPage_OnsiteExperiment_False_01() FAILED with cause : Clothes Men sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:11:27,053 INFO  [Log] Test Suite bitti.
+2025-12-13 05:12:24,041 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:12:25,615 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:12:28,342 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:12:39,130 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:12:44,920 INFO  [Log] Clothes Women button tıklandı.
+2025-12-13 05:12:50,063 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ClothesMenPage_OnsiteExperiment_False_01()_20251213_051249.png
+2025-12-13 05:12:50,065 INFO  [Log] Test bitti.
+2025-12-13 05:12:50,069 ERROR [Log] MyStore_ClothesMenPage_OnsiteExperiment_False_01() FAILED with cause : Clothes Women sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:12:50,177 INFO  [Log] Test Suite bitti.
+2025-12-13 05:16:43,967 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:16:45,455 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:16:49,430 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:17:00,020 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:17:05,451 INFO  [Log] ContantUs button tıklandı.
+2025-12-13 05:17:10,603 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ContantUsPage_OnsiteExperiment_False_01()_20251213_051710.png
+2025-12-13 05:17:10,604 INFO  [Log] Test bitti.
+2025-12-13 05:17:10,608 ERROR [Log] MyStore_ContantUsPage_OnsiteExperiment_False_01() FAILED with cause : Contant Us Page sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:17:10,721 INFO  [Log] Test Suite bitti.
+2025-12-13 05:18:16,108 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:18:17,577 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:18:21,598 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:18:32,227 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:18:38,498 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyAboutUsPage_OnsiteExperiment_False_01()_20251213_051838.png
+2025-12-13 05:18:38,500 INFO  [Log] Test bitti.
+2025-12-13 05:18:38,508 ERROR [Log] MyStore_OurCompanyAboutUsPage_OnsiteExperiment_False_01() FAILED with cause : element click intercepted: Element <a id="link-cms-page-4-2" class="cms-page-link" href="https://piratesquad.rocks/content/4-about-us" title="Learn more about us">...</a> is not clickable at point (711, 891). Other element would receive the click: <select name="desktop-variation-list" id="desktop-variation-list" class="inspector-variation-list" title="[1725] [OPT] QA Recruitment Task[1725] [OPT] QA Recruitment Task">...</select>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-VJ727E6', ip: '192.168.1.67', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f28b7b77bb8b6b910e9e2f1f7c311905, clickElement {id=f.3834974FD4125A435923CD5E298FE77D.d.0A03368303875A7E40BF68C46B7DC737.e.92}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\90553\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58188}, goog:processID: 11820, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:58188/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on WINDOWS (f28b7b77bb8b6b910e9e2f1f7c311905)] -> xpath: //a[contains(text(),'About us')]]
+Session ID: f28b7b77bb8b6b910e9e2f1f7c311905
+2025-12-13 05:18:38,620 INFO  [Log] Test Suite bitti.
+2025-12-13 05:20:54,268 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:20:55,691 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:20:58,579 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:21:09,211 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:21:15,455 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyAboutUsPage_OnsiteExperiment_False_01()_20251213_052115.png
+2025-12-13 05:21:15,456 INFO  [Log] Test bitti.
+2025-12-13 05:21:15,462 ERROR [Log] MyStore_OurCompanyAboutUsPage_OnsiteExperiment_False_01() FAILED with cause : element click intercepted: Element <a id="link-cms-page-4-2" class="cms-page-link" href="https://piratesquad.rocks/content/4-about-us" title="Learn more about us">...</a> is not clickable at point (711, 891). Other element would receive the click: <select name="desktop-variation-list" id="desktop-variation-list" class="inspector-variation-list" title="[1725] [OPT] QA Recruitment Task[1725] [OPT] QA Recruitment Task">...</select>
+  (Session info: chrome=142.0.7444.176)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-VJ727E6', ip: '192.168.1.67', os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.12'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [97b77de0fcc38a4e6d462baf07682565, clickElement {id=f.5AF11699A6A30C9B8AD8A97AB82635BE.d.2F088A70E127B282EBA7182635DD1D8C.e.84}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\90553\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58228}, goog:processID: 3120, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:58228/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on WINDOWS (97b77de0fcc38a4e6d462baf07682565)] -> xpath: //a[contains(text(),'About us')]]
+Session ID: 97b77de0fcc38a4e6d462baf07682565
+2025-12-13 05:21:15,562 INFO  [Log] Test Suite bitti.
+2025-12-13 05:21:59,293 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:22:00,791 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:22:05,637 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:22:16,242 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:22:17,215 INFO  [Log] Our Company About Us button tıklandı.
+2025-12-13 05:22:22,378 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyAboutUsPage_OnsiteExperiment_False_01()_20251213_052222.png
+2025-12-13 05:22:22,379 INFO  [Log] Test bitti.
+2025-12-13 05:22:22,385 ERROR [Log] MyStore_OurCompanyAboutUsPage_OnsiteExperiment_False_01() FAILED with cause : Our Company About Us sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:22:22,494 INFO  [Log] Test Suite bitti.
+2025-12-13 05:24:29,110 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:24:30,577 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:24:34,911 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:24:45,565 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:24:45,961 INFO  [Log] Our Company Contact Us button tıklandı.
+2025-12-13 05:24:51,132 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyContactUsPage_OnsiteExperiment_False_01()_20251213_052451.png
+2025-12-13 05:24:51,134 INFO  [Log] Test bitti.
+2025-12-13 05:24:51,138 ERROR [Log] MyStore_OurCompanyContactUsPage_OnsiteExperiment_False_01() FAILED with cause : Our Company Contact Us sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:24:51,240 INFO  [Log] Test Suite bitti.
+2025-12-13 05:27:08,905 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:27:10,375 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:27:14,294 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:27:25,061 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:27:25,532 INFO  [Log] Your Company Delivery button tıklandı.
+2025-12-13 05:27:30,695 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyDeliveryPage_OnsiteExperiment_False_01()_20251213_052730.png
+2025-12-13 05:27:30,697 INFO  [Log] Test bitti.
+2025-12-13 05:27:30,701 ERROR [Log] MyStore_OurCompanyDeliveryPage_OnsiteExperiment_False_01() FAILED with cause : Our Company Delivery sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:27:30,833 INFO  [Log] Test Suite bitti.
+2025-12-13 05:28:57,421 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:28:58,934 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:29:03,079 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:29:13,685 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:29:14,138 INFO  [Log] Our Company Legal Notice button tıklandı.
+2025-12-13 05:29:19,283 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyLegalNoticePage_OnsiteExperiment_False_01()_20251213_052919.png
+2025-12-13 05:29:19,284 INFO  [Log] Test bitti.
+2025-12-13 05:29:19,288 ERROR [Log] MyStore_OurCompanyLegalNoticePage_OnsiteExperiment_False_01() FAILED with cause : Our Company Legal Notice sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:29:19,385 INFO  [Log] Test Suite bitti.
+2025-12-13 05:30:23,642 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:30:25,135 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:30:28,973 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:30:40,102 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:30:41,342 INFO  [Log] Our Company Secure Payment button tıklandı.
+2025-12-13 05:30:46,487 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanySecurePaymentPage_OnsiteExperiment_False_01()_20251213_053046.png
+2025-12-13 05:30:46,488 INFO  [Log] Test bitti.
+2025-12-13 05:30:46,494 ERROR [Log] MyStore_OurCompanySecurePaymentPage_OnsiteExperiment_False_01() FAILED with cause : Our Company Secure Payment sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:30:46,600 INFO  [Log] Test Suite bitti.
+2025-12-13 05:32:15,985 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:32:17,500 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:32:23,037 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:32:33,642 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:32:34,174 INFO  [Log] Our Company Terms And Conditions Of Use button tıklandı.
+2025-12-13 05:32:39,348 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_OurCompanyTermsAndConditionsOfUsePage_OnsiteExperiment_False_01()_20251213_053239.png
+2025-12-13 05:32:39,349 INFO  [Log] Test bitti.
+2025-12-13 05:32:39,354 ERROR [Log] MyStore_OurCompanyTermsAndConditionsOfUsePage_OnsiteExperiment_False_01() FAILED with cause : Our Company Terms And Conditions Of Use sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:32:39,470 INFO  [Log] Test Suite bitti.
+2025-12-13 05:36:36,702 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:36:38,147 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:36:43,437 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:36:54,404 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:36:55,174 INFO  [Log] Products Best Sales button tıklandı.
+2025-12-13 05:37:00,329 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ProductsBestSalesPage_OnsiteExperiment_False_01()_20251213_053700.png
+2025-12-13 05:37:00,331 INFO  [Log] Test bitti.
+2025-12-13 05:37:00,335 ERROR [Log] MyStore_ProductsBestSalesPage_OnsiteExperiment_False_01() FAILED with cause : Products New Products Page sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:37:00,440 INFO  [Log] Test Suite bitti.
+2025-12-13 05:38:35,055 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:38:36,475 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:38:39,663 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:38:50,124 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:38:50,479 INFO  [Log] Products New Products Button button tıklandı.
+2025-12-13 05:38:55,626 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ProductsNewProductsPage_OnsiteExperiment_False_01()_20251213_053855.png
+2025-12-13 05:38:55,628 INFO  [Log] Test bitti.
+2025-12-13 05:38:55,632 ERROR [Log] MyStore_ProductsNewProductsPage_OnsiteExperiment_False_01() FAILED with cause : Products New Products Page sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:38:55,734 INFO  [Log] Test Suite bitti.
+2025-12-13 05:40:45,779 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:40:47,216 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:41:02,795 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:41:13,268 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:41:13,624 INFO  [Log] Products New Products Button button tıklandı.
+2025-12-13 05:41:18,764 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_ProductsNewProductsPage_OnsiteExperiment_False_01()_20251213_054118.png
+2025-12-13 05:41:18,766 INFO  [Log] Test bitti.
+2025-12-13 05:41:18,772 ERROR [Log] MyStore_ProductsNewProductsPage_OnsiteExperiment_False_01() FAILED with cause : Products New Products Page sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:41:18,877 INFO  [Log] Test Suite bitti.
+2025-12-13 05:42:52,754 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:42:54,244 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:42:59,977 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:43:10,681 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:43:11,136 INFO  [Log] Products Prices Drop Button tıklandı.
+2025-12-13 05:43:26,653 INFO  [Log] Test bitti.
+2025-12-13 05:43:26,657 INFO  [Log] MyStore_ProductsPricesDropPage_OnsiteExperiment_False_01() PASSED
+2025-12-13 05:43:26,760 INFO  [Log] Test Suite bitti.
+2025-12-13 05:44:34,568 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:44:36,026 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:44:38,174 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:44:48,805 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:44:49,421 INFO  [Log] Sing In button tıklandı.
+2025-12-13 05:44:54,586 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_SingInPage_OnsiteExperiment_False_01()_20251213_054454.png
+2025-12-13 05:44:54,587 INFO  [Log] Test bitti.
+2025-12-13 05:44:54,591 ERROR [Log] MyStore_SingInPage_OnsiteExperiment_False_01() FAILED with cause : Sing In sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:44:54,690 INFO  [Log] Test Suite bitti.
+2025-12-13 05:46:56,477 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:46:57,952 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:46:59,788 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:47:10,472 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:47:11,162 INFO  [Log] Our Account Addresses button tıklandı.
+2025-12-13 05:47:16,312 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_yourAccountAddressesPage_OnsiteExperiment_False_01()_20251213_054716.png
+2025-12-13 05:47:16,314 INFO  [Log] Test bitti.
+2025-12-13 05:47:16,318 ERROR [Log] MyStore_yourAccountAddressesPage_OnsiteExperiment_False_01() FAILED with cause : Your Account Personal Info sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:47:16,446 INFO  [Log] Test Suite bitti.
+2025-12-13 05:49:24,230 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:49:26,194 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:49:28,129 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:49:38,683 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:49:39,227 INFO  [Log] Our Account Credit Slips button tıklandı.
+2025-12-13 05:49:44,364 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_yourAccountCreditSlipsPage_OnsiteExperiment_False_01()_20251213_054944.png
+2025-12-13 05:49:44,365 INFO  [Log] Test bitti.
+2025-12-13 05:49:44,369 ERROR [Log] MyStore_yourAccountCreditSlipsPage_OnsiteExperiment_False_01() FAILED with cause : Your Account Credit Slips sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:49:44,472 INFO  [Log] Test Suite bitti.
+2025-12-13 05:52:15,216 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:52:16,652 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:52:18,992 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:52:29,685 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:52:30,485 INFO  [Log] Your Account Orders button tıklandı.
+2025-12-13 05:52:35,641 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_yourAccountOrdersPage_OnsiteExperiment_False_01()_20251213_055235.png
+2025-12-13 05:52:35,642 INFO  [Log] Test bitti.
+2025-12-13 05:52:35,649 ERROR [Log] MyStore_yourAccountOrdersPage_OnsiteExperiment_False_01() FAILED with cause : Your Account Orders sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:52:35,757 INFO  [Log] Test Suite bitti.
+2025-12-13 05:55:11,905 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:55:13,372 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:55:21,887 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:55:33,203 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:55:34,828 INFO  [Log] Your Account Orders button tıklandı.
+2025-12-13 05:55:39,952 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_yourAccountOrdersPage_OnsiteExperiment_False_01()_20251213_055539.png
+2025-12-13 05:55:39,954 INFO  [Log] Test bitti.
+2025-12-13 05:55:39,958 ERROR [Log] MyStore_yourAccountOrdersPage_OnsiteExperiment_False_01() FAILED with cause : Your Account Orders sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:55:40,062 INFO  [Log] Test Suite bitti.
+2025-12-13 05:57:03,787 INFO  [Log] Test Suite başlatıldı.
+2025-12-13 05:57:05,239 INFO  [Log] Yeni test başlatıldı.
+2025-12-13 05:57:14,895 INFO  [Log] Product 0 button tıklandı.
+2025-12-13 05:57:25,715 INFO  [Log] My Store Image button tıklandı.
+2025-12-13 05:57:26,716 INFO  [Log] Your Account Personal Info button tıklandı.
+2025-12-13 05:57:31,875 INFO  [Log] Ekran görüntüsü kaydedildi: C:\Users\90553\eclipse-workspace\selenium.testng\screenshots\Error_MyStore_yourAccountPersonalInfoPage_OnsiteExperiment_False_01()_20251213_055731.png
+2025-12-13 05:57:31,877 INFO  [Log] Test bitti.
+2025-12-13 05:57:31,883 ERROR [Log] MyStore_yourAccountPersonalInfoPage_OnsiteExperiment_False_01() FAILED with cause : Your Account Personal Info sayfasında popup aktif oldu. ==> expected: <false> but was: <true>
+2025-12-13 05:57:32,010 INFO  [Log] Test Suite bitti.
+2026-01-15 17:31:45,419 INFO  [Log] Test Suite başlatıldı.
+2026-01-15 17:31:47,357 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:31:50,702 INFO  [Log] Product 0 button tıklandı.
+2026-01-15 17:32:03,190 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,196 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_01() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, findElement {using=xpath, value=//a[contains(text(),'Prices drop')]}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,219 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,224 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,225 ERROR [Log] 1 - (390, 844) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,229 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,236 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,236 ERROR [Log] 2 - (768, 1024) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,239 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,244 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,244 ERROR [Log] 3 - (1366, 768) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,247 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,251 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,252 ERROR [Log] 4 - (1920, 1080) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,255 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,259 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,259 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_03() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,261 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,265 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,266 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_04() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,268 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,272 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,272 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_05() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,274 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,279 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,279 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_06() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,281 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,284 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,286 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_True_07() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,288 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,293 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,293 ERROR [Log] 1 - (390, 844) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,295 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,300 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,300 ERROR [Log] 2 - (768, 1024) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,303 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,307 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,308 ERROR [Log] 3 - (1366, 768) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,313 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,318 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,319 ERROR [Log] 4 - (1920, 1080) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,321 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,326 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,326 ERROR [Log] 1 - (390, 844) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,327 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,332 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,333 ERROR [Log] 2 - (768, 1024) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,334 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,340 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,340 ERROR [Log] 3 - (1366, 768) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,341 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,347 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,347 ERROR [Log] 4 - (1920, 1080) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,350 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,355 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,355 ERROR [Log] 1 - (390, 844) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,358 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,363 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,364 ERROR [Log] 2 - (768, 1024) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,366 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,373 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,374 ERROR [Log] 3 - (1366, 768) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,376 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,383 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,383 ERROR [Log] 4 - (1920, 1080) FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee
+2026-01-15 17:32:03,387 INFO  [Log] Yeni test başlatıldı.
+2026-01-15 17:32:03,392 INFO  [Log] Test bitti.
+2026-01-15 17:32:03,393 ERROR [Log] MyStore_HomepagePage_OnsiteExperiment_False_01() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=143.0.7499.193)
+Build info: version: '4.4.0', revision: 'e5c75ed026a'
+System info: host: 'DESKTOP-K3FJLRR', ip: '192.168.87.33', os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [1da8f1abdda4576a747fe7df5f013eee, get {url=https://www.piratesquad.rocks/?campBuilderTest=1&insBuild=MTYwODc=&insVar=YzE3MjU
+=&routeAlias=custom&queryHash=77e2ecf59905618c6426e9aa8cf7407c47293623d7496e
+3148944c81aeffce95&startDate=1741037400000}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 143.0.7499.193, chrome: {chromedriverVersion: 143.0.7499.192 (be2c1f4fd45..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57589}, goog:processID: 23412, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: WINDOWS, proxy: Proxy(), se:cdp: ws://localhost:57589/devtoo..., se:cdpVersion: 143.0.7499.193, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 1da8f1abdda4576a747fe7df5f013eee

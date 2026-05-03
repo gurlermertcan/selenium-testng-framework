@@ -1,0 +1,200 @@
+2026-02-07 22:17:18 INFO  [main] AutomationFramework: ╔══════════════════════════════════════════════╗
+2026-02-07 22:17:18 INFO  [main] AutomationFramework: ║        TEST CLASS BAŞLADI                    ║
+2026-02-07 22:17:18 INFO  [main] AutomationFramework: ╚══════════════════════════════════════════════╝
+2026-02-07 22:17:21 INFO  [main] AutomationFramework: TEST STARTED..
+2026-02-07 22:17:24 INFO  [main] AutomationFramework: Product 0 button tıklandı.
+2026-02-07 22:17:43 ERROR [main] AutomationFramework: ✗ HATA: MyStore_HomepagePage_OnsiteExperiment_True_01()
+2026-02-07 22:17:43 ERROR [main] AutomationFramework:   Mesaj: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21ce37a9deb70577199fd483011f3922, findElement {value=img[class='logo img-responsive'], using=css selector}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55806}, goog:processID: 15688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55806/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21ce37a9deb70577199fd483011f3922
+2026-02-07 22:17:43 ERROR [main] AutomationFramework: Screenshot alınırken teknik bir hata oluştu: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21ce37a9deb70577199fd483011f3922, screenshot {}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55806}, goog:processID: 15688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55806/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21ce37a9deb70577199fd483011f3922
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: TEST FINISH...
+2026-02-07 22:17:43 ERROR [main] AutomationFramework: MyStore_HomepagePage_OnsiteExperiment_True_01() FAILED with cause : no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=144.0.7559.133)
+Build info: version: '4.39.0', revision: '126f156aee'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.9'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [21ce37a9deb70577199fd483011f3922, findElement {value=img[class='logo img-responsive'], using=css selector}]
+Capabilities {acceptInsecureCerts: true, browserName: chrome, browserVersion: 144.0.7559.133, chrome: {chromedriverVersion: 144.0.7559.133 (7da823b1d59..., userDataDir: C:\Users\Lenovo\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55806}, goog:processID: 15688, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55806/devtoo..., se:cdpVersion: 144.0.7559.133, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 21ce37a9deb70577199fd483011f3922
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: Rapor gerekli yapılandırmalara uymadığı için gönderilmedi.
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: ╔══════════════════════════════════════════════╗
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: ║        TEST CLASS TAMAMLANDI                 ║
+2026-02-07 22:17:43 INFO  [main] AutomationFramework: ╚══════════════════════════════════════════════╝
+2026-05-03 20:34:04 INFO  [main] Log: Test suite başlatıldı.
+2026-05-03 20:34:04 INFO  [main] Log: Basket test started.
+2026-05-03 20:34:04 INFO  [main] Log: Homepage test started.
+2026-05-03 20:35:14 WARN  [main] TestNGContentHandler: It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Lenovo\Desktop\myhouse-selenium-junit5-framework-main\src\test\resources\testng\test1.xml] otherwise TestNG may fail or not work as expected.
+2026-05-03 20:35:15 INFO  [main] Log: Test suite başlatıldı.
+2026-05-03 20:35:15 INFO  [TestNG-tests-1] Log: Homepage test started.
+2026-05-03 20:35:32 INFO  [TestNG-tests-1] Log: Homepage test finished.
+2026-05-03 20:35:32 INFO  [TestNG-tests-1] Log: Basket test started.
+2026-05-03 20:35:40 INFO  [TestNG-tests-1] Log: Basket test finished.
+2026-05-03 20:35:40 INFO  [main] Log: Test suite başlatıldı.
+2026-05-03 20:38:12 INFO  [main] Log: Test suite baslatildi.
+2026-05-03 20:38:12 INFO  [main] Log: Basket test started.
+2026-05-03 20:38:24 INFO  [main] Log: Basket test finished.
+2026-05-03 20:38:24 INFO  [main] Log: Homepage test started.
+2026-05-03 20:38:34 INFO  [main] Log: Homepage test finished.
+2026-05-03 20:38:34 INFO  [main] Log: Test suite tamamlandi.
+2026-05-03 20:38:44 WARN  [main] TestNGContentHandler: It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Lenovo\Desktop\myhouse-selenium-junit5-framework-main\src\test\resources\testng\test1.xml] otherwise TestNG may fail or not work as expected.
+2026-05-03 20:38:45 INFO  [main] Log: Test suite baslatildi.
+2026-05-03 20:38:45 INFO  [TestNG-tests-1] Log: Homepage test started.
+2026-05-03 20:39:02 INFO  [TestNG-tests-1] Log: Homepage test finished.
+2026-05-03 20:39:02 INFO  [TestNG-tests-1] Log: Basket test started.
+2026-05-03 20:39:12 INFO  [TestNG-tests-1] Log: Basket test finished.
+2026-05-03 20:39:27 INFO  [main] Log: Test suite tamamlandi.
+2026-05-03 20:49:59 WARN  [main] TestNGContentHandler: It is strongly recommended to add "<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >" at the top of the suite file [C:\Users\Lenovo\Desktop\myhouse-selenium-junit5-framework-main\src\test\resources\testng\test1.xml] otherwise TestNG may fail or not work as expected.
+2026-05-03 20:50:00 INFO  [main] AutomationFramework: TEST EXECUTION STARTED
+2026-05-03 20:50:00 INFO  [TestNG-tests-2] AutomationFramework: ==============================================
+2026-05-03 20:50:00 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:00 INFO  [TestNG-tests-2] AutomationFramework: TEST CLASS STARTED: BasketTest
+2026-05-03 20:50:00 INFO  [TestNG-tests-1] AutomationFramework: TEST CLASS STARTED: HomepageTest
+2026-05-03 20:50:00 INFO  [TestNG-tests-2] AutomationFramework: ==============================================
+2026-05-03 20:50:00 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:02 INFO  [TestNG-tests-1] AutomationFramework: Homepage test started.
+2026-05-03 20:50:02 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:02 INFO  [TestNG-tests-2] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:04 INFO  [TestNG-tests-1] AutomationFramework: testOne PASSED
+2026-05-03 20:50:04 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:04 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:04 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:04 INFO  [TestNG-tests-2] AutomationFramework: testOne PASSED
+2026-05-03 20:50:04 INFO  [TestNG-tests-2] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:04 INFO  [TestNG-tests-2] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:04 INFO  [TestNG-tests-2] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: testThree PASSED
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: testThree PASSED
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:05 INFO  [TestNG-tests-2] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:05 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: testThree PASSED
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: testThree PASSED
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: ==============================================
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: TEST CLASS FINISHED: BasketTest
+2026-05-03 20:50:06 INFO  [TestNG-tests-2] AutomationFramework: ==============================================
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: TEST CLASS FINISHED: HomepageTest
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: Homepage test finished.
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: TEST CLASS STARTED: BasketTest
+2026-05-03 20:50:06 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:07 INFO  [TestNG-tests-1] AutomationFramework: Basket test started.
+2026-05-03 20:50:07 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:09 INFO  [TestNG-tests-1] AutomationFramework: TEST STARTED..
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: testThree PASSED
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: TEST FINISH...
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: TEST CLASS FINISHED: BasketTest
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: ==============================================
+2026-05-03 20:50:10 INFO  [TestNG-tests-1] AutomationFramework: Basket test finished.
+2026-05-03 20:50:10 INFO  [main] AutomationFramework: TEST EXECUTION FINISHED in 10278 ms
+2026-05-03 20:55:23 INFO  [main] AutomationFramework: TEST EXECUTION STARTED
+2026-05-03 20:55:23 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:23 INFO  [main] AutomationFramework: TEST CLASS STARTED: BasketTest
+2026-05-03 20:55:23 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:25 INFO  [main] AutomationFramework: Basket test started.
+2026-05-03 20:55:25 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: testOne PASSED
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:27 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: TEST CLASS FINISHED: BasketTest
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:28 INFO  [main] AutomationFramework: Basket test finished.
+2026-05-03 20:55:29 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:29 INFO  [main] AutomationFramework: TEST CLASS STARTED: HomepageTest
+2026-05-03 20:55:29 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:30 INFO  [main] AutomationFramework: Homepage test started.
+2026-05-03 20:55:30 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: testOne PASSED
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:31 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:32 INFO  [main] AutomationFramework: TEST STARTED..
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: testThree PASSED
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: Rapor gerekli yapilandirmalara uymadigi icin gonderilmedi.
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: TEST FINISH...
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: TEST CLASS FINISHED: HomepageTest
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: ==============================================
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: Homepage test finished.
+2026-05-03 20:55:33 INFO  [main] AutomationFramework: TEST EXECUTION FINISHED in 9835 ms

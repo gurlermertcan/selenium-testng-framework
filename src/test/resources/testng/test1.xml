@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="My Store" parallel='tests' thread-count="2">
+    <listeners>
+        <listener class-name="com.test.selenium.testng.listener.TestListener"/>
+    </listeners>
+	<test name="Smoke">
+		<parameter name="browser" value="chrome"/>
+		<classes>
+			<class name="com.test.selenium.testng.tests.HomepageTest">
+				<methods>
+            			<include name="testOne"/>
+            			<include name="testThree"/>
+        		</methods>
+			</class>
+			<class name="com.test.selenium.testng.tests.BasketTest">
+				<methods>
+					<exclude name="testOne"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Regression Tests">
+		<parameter name="browser" value="firefox"/>
+		<groups>
+			<run>
+				<include name="regression"/>
+				<exclude name="slow"/>
+			</run>
+		</groups>
+		<classes>
+	        <class name="com.test.selenium.testng.tests.BasketTest"/>
+	    </classes>
+	</test>
+</suite>
